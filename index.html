@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fun Times Guys</title>
+  <style>
+    :root {
+      --bg: #12110f;
+      --panel: #1c1a17;
+      --line: #3a342c;
+      --text: #f3ece1;
+      --muted: #b7ad9f;
+      --accent: #e2b15a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(ellipse at top, rgba(226, 177, 90, 0.12), transparent 42%),
+        var(--bg);
+      color: var(--text);
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      letter-spacing: 0.02em;
+    }
+
+    .lead {
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    a {
+      display: block;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--panel);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      border-color: var(--accent);
+      outline: none;
+    }
+
+    strong {
+      display: block;
+      font-size: 1.15rem;
+    }
+
+    span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-family: Inter, system-ui, sans-serif;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Fun Times Guys</h1>
+    <p class="lead">Pick a game and play in the browser.</p>
+    <ul>
+      <li><a href="apple_and_cherry_pixel_quest.html"><strong>Apple &amp; Cherry Pixel Quest</strong><span>A pixel adventure.</span></a></li>
+      <li><a href="baby%20dragon%20game.html"><strong>Baby Dragon Defender</strong><span>Protect the nest.</span></a></li>
+      <li><a href="glimmer-deep.html"><strong>Witchwood</strong><span>Explore the woods.</span></a></li>
+      <li><a href="monster-keep.html"><strong>Monster Keep</strong><span>Defend the keep.</span></a></li>
+      <li><a href="Horror%20Book%20Escape.html"><strong>Horror Book Escape</strong><span>Find a way out.</span></a></li>
+      <li><a href="Illegal%20Duels%20%5BRELEASE%5D.html"><strong>Illegal Duels</strong><span>A duel game.</span></a></li>
+      <li><a href="Three%20Way%20Mahem.html"><strong>Three Way Mahem</strong><span>A three-player fight.</span></a></li>
+      <li><a href="Book%20Batches/Book%20Batches.html"><strong>Book Batches</strong><span>Make and keep picture books.</span></a></li>
+    </ul>
+  </main>
+</body>
+</html>
